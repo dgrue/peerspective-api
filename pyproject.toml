@@ -1,0 +1,31 @@
+[project]
+name = "server"
+version = "0.1.0"
+description = "API for Peerspective, an application for computer-mediated peer writing feedback using read-aloud / think-aloud"
+readme = "README.md"
+authors = [
+    { name = "Dustin Grue", email = "dustin.grue@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "alembic>=1.20.1",
+    "fastapi[standard]>=0.165.0",
+    "gunicorn>=27.0.1",
+    "openai>=3.62.2",
+    "psycopg>=3.3.9",
+    "pydantic[email]>=2.14.4",
+    "pyjwt[crypto]>=2.15.1",
+    "sqlalchemy>=2.1.9",
+]
+
+[project.scripts]
+get-login-url = "server.lti.get_login_url:main"
+
+[build-system]
+requires = ["uv_build>=0.12.1,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = []
+
+[tool.fastapi]

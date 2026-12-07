@@ -1,0 +1,28 @@
+# Editor files
+.vscode/
+*sublime-workspace
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Thumbnails
+.DS_Store?
+Thumbs.db
+
+# dotenv
+.env
+.env.*
+!.env.example
+
+# Package artifacts
+__pycache__/
+.venv/
+*.egg-info/
+
+# Deployment
+Procfile
+alembic/versions
